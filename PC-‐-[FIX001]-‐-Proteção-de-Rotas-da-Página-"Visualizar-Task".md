@@ -1,4 +1,23 @@
-### Proposta:
+# 1. Issue a ser Corrigida:
+
+**Número da Issue:** FIX001
+
+**Descrição:** Ao mudar o ID de uma task pela URL podemos ter acesso a tasks de outros usuários.
+
+# 2. Detalhes da Correção Proposta:
+
+Implementar verificação do autor da task, para que apenas o proprietário tenha acesso.
+
+# 3. Benefícios da Correção:
+
+Maior segurança nos dados, impedindo acesso de terceiros.
+
+# 4. Justificativa:
+
+A segurança é uma prioridade. Reforçar a proteção de rotas é essencial para prevenir acessos não autorizados, protegendo dados sensíveis e mantendo a integridade do sistema.
+
+# 5. Procedimento de Implementação:
+
 - Adicionar uma verificação de permissão ao solicitar os dados de uma Task, deve ser realizado na "Views" do app "Task", na classe "DetailTask". Essa verificação pode ser feita comparando os dados de identificação do usuario logado com as informações da "Task", utilizando o campo "pk" e "user".
 - Campos da Task:
 ```
