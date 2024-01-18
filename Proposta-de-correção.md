@@ -2,8 +2,11 @@
 
 # Issues
 
-### [FIX001] - Proteção de Rotas
+### [FIX001] - Proteção de Rotas da Página "Visualizar Task"
 Identificamos falhas na proteção de rotas do sistema. Propomos a implementação de medidas adicionais de segurança para garantir que apenas usuários autorizados tenham acesso a determinadas áreas do aplicativo.
+
+### [FIX002] - Proteção de Rotas da Página "Editar Task"
+Similar a Issue [FIX001]
 
 ### [FIX003] - Aprimoramento de Interface Gráfica
 A interface gráfica do sistema pode ser aprimorada para garantir uma experiência visual mais intuitiva. Proponho ajustes no layout e na usabilidade, visando tornar a interface mais amigável e alinhada com as expectativas dos usuários.
@@ -14,6 +17,9 @@ Observamos que há oportunidades de otimização na navegação do sistema, prin
 ### [FIX005] - Notificação de Usuário
 Atualmente, as notificações de usuário não estão sendo exibidas corretamente. Proponho uma revisão no sistema de notificações, visando assegurar que os usuários recebam alertas de maneira consistente e oportuna.
 
+### [FIX006] - Proteção de Rotas da Página "Deletar Task"
+Similar a Issue [FIX001]
+
 # Detalhes da Correção Proposta
 Para cada issue, estaremos preparando documentos detalhados com as propostas de correção, incluindo códigos, alterações necessárias e, quando aplicável, mockups.
 
@@ -23,7 +29,7 @@ As correções propostas visam melhorar a usabilidade, segurança e desempenho d
 # Justificativa
 A necessidade de implementar as correções propostas no Sistema ToDoList baseia-se em uma análise detalhada das funcionalidades atuais e nas observações de usuários, destacando oportunidades de aprimoramento nos seguintes aspectos:
 
-1. **[FIX0001] - Proteção de Rotas:**
+1. **[FIX0001] - Proteção de Rotas da Página "Visualizar Task":**
 
 **Problema Identificado:** Falhas identificadas na proteção de rotas podem comprometer a segurança do sistema.
 
