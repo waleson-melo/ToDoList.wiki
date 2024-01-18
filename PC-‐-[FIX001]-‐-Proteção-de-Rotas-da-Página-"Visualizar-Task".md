@@ -1,0 +1,30 @@
+### Proposta:
+- Adicionar uma verificação de permissão ao solicitar os dados de uma Task, deve ser realizado na "Views" do app "Task", na classe "DetailTask". Essa verificação pode ser feita comparando os dados de identificação do usuario logado com as informações da "Task", utilizando o campo "pk" e "user".
+- Campos da Task:
+```
+from django.db import models
+from django.contrib.auth.models import User
+
+
+class Task(models.Model):
+    user = models.ForeignKey(User, on_delete=models.CASCADE, null=True, blank=True)
+    title = models.CharField(max_length=50)
+    description = models.TextField(max_length=300, null=True, blank=True)
+    complete = models.BooleanField(default=False)
+    created = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return self.title
+
+    class Meta:
+        ordering = ['complete']
+
+```
+
+- Classe responsável por mostrar os dados (Onde deve ser implementada a verificação):
+```
+class DetailTask(LoginRequiredMixin, DetailView):
+    template_name = 'task_detail.html'
+    model = Task
+    context_object_name = 'task'
+```
